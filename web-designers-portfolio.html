@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Web Designer Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    color:#333;
+}
+
+header{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+header h1{
+    font-size:2.5rem;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:1.1rem;
+    color:#cbd5e1;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:50px 0;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:2rem;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.project{
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.project:hover{
+    transform:translateY(-8px);
+}
+
+.project img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.project-content{
+    padding:20px;
+}
+
+.project-content h3{
+    margin-bottom:10px;
+}
+
+.project-content p{
+    color:#666;
+    line-height:1.6;
+    margin-bottom:15px;
+}
+
+.btn{
+    display:inline-block;
+    text-decoration:none;
+    background:#2563eb;
+    color:white;
+    padding:10px 20px;
+    border-radius:5px;
+}
+
+.about{
+    text-align:center;
+    background:white;
+    padding:50px;
+    border-radius:12px;
+    margin-top:60px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+}
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:50px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>John Doe</h1>
+    <p>Creative Web Designer & Front-End Developer</p>
+</header>
+
+<div class="container">
+
+    <h2 class="section-title">My Portfolio</h2>
+
+    <div class="gallery">
+
+        <div class="project">
+            <img src="https://via.placeholder.com/600x400" alt="Project 1">
+            <div class="project-content">
+                <h3>Corporate Website</h3>
+                <p>Modern business website with responsive design and professional layout.</p>
+                <a href="#" class="btn">View Project</a>
+            </div>
+        </div>
+
+        <div class="project">
+            <img src="https://via.placeholder.com/600x400" alt="Project 2">
+            <div class="project-content">
+                <h3>E-Commerce Store</h3>
+                <p>Online shopping platform featuring product catalog and secure checkout.</p>
+                <a href="#" class="btn">View Project</a>
+            </div>
+        </div>
+
+        <div class="project">
+            <img src="https://via.placeholder.com/600x400" alt="Project 3">
+            <div class="project-content">
+                <h3>Restaurant Website</h3>
+                <p>Elegant website showcasing menus, reservations, and customer reviews.</p>
+                <a href="#" class="btn">View Project</a>
+            </div>
+        </div>
+
+        <div class="project">
+            <img src="https://via.placeholder.com/600x400" alt="Project 4">
+            <div class="project-content">
+                <h3>Portfolio Website</h3>
+                <p>Personal branding website designed for creative professionals.</p>
+                <a href="#" class="btn">View Project</a>
+            </div>
+        </div>
+
+        <div class="project">
+            <img src="https://via.placeholder.com/600x400" alt="Project 5">
+            <div class="project-content">
+                <h3>Landing Page Design</h3>
+                <p>High-converting landing page optimized for lead generation campaigns.</p>
+                <a href="#" class="btn">View Project</a>
+            </div>
+        </div>
+
+        <div class="project">
+            <img src="https://via.placeholder.com/600x400" alt="Project 6">
+            <div class="project-content">
+                <h3>Educational Portal</h3>
+                <p>User-friendly learning platform with responsive and accessible design.</p>
+                <a href="#" class="btn">View Project</a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="about">
+        <h2>About Me</h2>
+        <br>
+        <p>
+            I specialize in creating responsive, modern, and user-friendly websites
+            for businesses, startups, and entrepreneurs. My focus is on delivering
+            visually appealing designs that provide excellent user experiences.
+        </p>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Web Designer Portfolio. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
